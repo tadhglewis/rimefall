@@ -22,7 +22,9 @@ Start with your tips over the ridge. Pick a landing, give the rock a little room
 
 ## Play
 
-Open **`dist/index.html`** directly in a modern browser with WebGL2 and hardware acceleration. That one file contains the game. No network, server or build is needed to play it. Give the window focus and press **Enter** or tap a button to enable sound. For a consistent save location, or to work on the source, run `npm run serve` in this directory and open [the local game](http://127.0.0.1:5173/). The [packaged version](http://127.0.0.1:5173/dist/index.html) is also available through that server.
+`dist/` isn't kept in this repository. Build it first with `npm ci && npm run build`.
+
+Open **`dist/index.html`** directly in a modern browser with WebGL2 and hardware acceleration. That one file contains the game. No network or server is needed to play it. Give the window focus and press **Enter** or tap a button to enable sound. For a consistent save location, or to work on the source, run `npm run serve` in this directory and open [the local game](http://127.0.0.1:5173/). The [packaged version](http://127.0.0.1:5173/dist/index.html) is also available through that server.
 
 The title menu has **繁體中文** and **Skis / Board** in the upper corner. Choose **Light** under Settings → Graphics for smaller GPUs. If the helmet rolls too much, try **Chase**, reduce Camera movement and Lens distortion, or set Helmet during tricks to **Steady**. The default cuts to a pole camera for tricks. Full rotation follows the rider through the whole flip.
 
